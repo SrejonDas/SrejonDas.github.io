@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Srejon Das</title>
+<meta name="claude:search" content="Personal portfolio website of Srejon Das, an electrical engineer studying energy storage and electricity markets. Visitors can run a battery storage price simulator, see animated research interests and filter 19 academic projects by theme. Each project has its own schematic drawing. Navy, white, pale green and amber pages. Also known as an academic homepage, online CV or personal site.">
+<meta name="description" content="Srejon Das: energy storage, electricity markets and smart grids. Erasmus Mundus Joint Master in Smart Cities and Communities.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b1f44;--deep:#071531;--amber:#ffb52e;--sky:#8dbdff;--ink:#0d1a33;--soft:#4b5873;--line:#d5dbe7}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth;background:var(--navy)}
+body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:400 16.5px/1.58 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:118%;line-height:1.08;margin:0;text-wrap:balance}h2{font-size:clamp(30px,4.2vw,46px);font-weight:700}h3{font-size:20px;line-height:1.22;font-weight:700}
+p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:3px}ul{margin:0;padding:0;list-style:none}img,svg{display:block;max-width:100%}
+.band{padding:clamp(52px,7vw,96px) max(5vw,18px)}.in{max-width:1200px;margin:auto}.dark{background:var(--navy);color:#fff}.gold{background:var(--amber);color:var(--deep)}
+.lead{font-size:18.5px;margin-top:14px}.dim{color:var(--soft)}.dark .dim{color:#c3d0ea}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:2px solid currentColor;border-radius:4px;background:none;color:inherit;font:600 16px/1 Archivo,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn.on,.btn.solid{background:var(--deep);border-color:var(--deep);color:#fff}.dark .btn.solid{background:var(--amber);border-color:var(--amber);color:var(--deep)}
+:focus-visible{outline:3px solid #2d7bff;outline-offset:3px}
+.tags{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:14px;font-size:14.5px;color:var(--soft)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{position:sticky;top:0;z-index:9;background:var(--deep);color:#fff;padding:0 max(5vw,18px)}
+header .in{display:flex;align-items:center;justify-content:space-between;min-height:62px;gap:20px}
+header a{text-decoration:none}.me{font-weight:700;font-stretch:118%;font-size:18px;white-space:nowrap}
+nav{display:flex;gap:4px 22px}nav a{padding:12px 0;font-size:15.5px;border-bottom:2px solid transparent}nav a:hover,nav a[aria-current]{border-color:var(--amber)}
+#menu{display:none}
+@media(max-width:900px){#menu{display:inline-flex;min-height:44px;padding:0 14px}header .in{flex-wrap:wrap}nav{display:none;width:100%;flex-wrap:wrap;padding-bottom:14px}nav.open{display:grid;grid-template-columns:1fr 1fr}}
+</style>
+<header><div class="in"><a class="me" href="#top">Srejon Das</a><button id="menu" class="btn" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="#research">Research</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#publications">Publications</a><a href="#skills">Skills</a><a href="#activities">Activities</a><a href="#contact">Contact</a></nav></div></header>
+
+<main id="home">
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);background:var(--navy);color:#fff;min-height:min(600px,78vh)}
+.hero>div{padding:clamp(40px,6vw,84px) clamp(18px,4vw,60px) clamp(40px,6vw,84px) max(5vw,18px,calc((100vw - 1200px)/2));align-self:center}
+.hero h1{font-size:clamp(44px,7vw,84px);font-weight:800;letter-spacing:-.015em}
+.hero .lead{font-size:clamp(18px,1.9vw,22px);line-height:1.45;margin:20px 0 28px;max-width:34em}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 28px}.facts b{display:block;font-size:19px;font-stretch:112%;line-height:1.25}.facts span{font-size:15px;color:#c3d0ea}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero img{aspect-ratio:1/1;height:auto}.facts{grid-template-columns:1fr;gap:16px}}
+</style>
+<section class="hero dark" id="top"><div><h1>Srejon Das</h1>
+<p class="lead">I am an electrical engineer working across energy storage, smart grids and electricity markets. I use simulation, data and market analysis to understand how storage projects perform, technically and financially. I am currently studying for an Erasmus Mundus Joint Master in Smart Cities and Communities across Finland, Greece and Spain, specialising in Smart Energy – Smart Grids.</p>
+<div class="acts"><a class="btn solid" id="cv" href="Srejon_Das_CV.pdf" download="Srejon_Das_CV.pdf">Download my CV</a><a class="btn" href="#contact">Get in touch</a></div></div>
+<img src="srejon.jpg" alt="Srejon Das in a light grey blazer and dark green shirt" width="900" height="1080"></section>
+<section class="band" style="background:var(--deep);color:#fff;padding-block:32px"><div class="in facts"><div><b>Erasmus Mundus scholar</b><span>Fully funded by the European Union</span></div><div><b>B.Sc. with distinction</b><span>CGPA 3.84/4.00, ranked 4th in class</span></div><div><b>19 academic projects</b><span>Storage, markets, data and buildings</span></div></div></section>
+
+<style>
+.sim{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(28px,4vw,64px);align-items:start}
+.sim svg{width:100%;height:360px;overflow:visible}.sim text{font:600 13.5px Archivo,Arial,sans-serif;fill:var(--deep)}
+.sim label,.sim legend{font-weight:700;display:block;padding:0}.sim fieldset{border:0;padding:0;margin:20px 0}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:none;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:6px;background:var(--deep);border-radius:3px}input[type=range]::-moz-range-track{height:6px;background:var(--deep);border-radius:3px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-11px;border-radius:50%;background:#fff;border:5px solid var(--deep)}input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#fff;border:5px solid var(--deep)}
+.out{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:6px 0 0}.out b{display:block;font-size:clamp(34px,4.4vw,52px);font-stretch:118%;line-height:1.05;font-variant-numeric:tabular-nums}.out span{font-size:15px;line-height:1.35;display:block}
+.seg{display:flex;gap:8px;margin-top:8px}
+@media(max-width:860px){.sim{grid-template-columns:1fr}.sim svg{height:290px}}
+</style>
+<section class="band" id="simulator" style="background:#ecf7f0;color:var(--deep)"><div class="in sim"><div><h2>More batteries, smaller profits</h2>
+<p class="lead">A battery buys power when it is cheap and sells when it is expensive. When many do the same, they flatten the price they depend on. This is price cannibalisation.</p>
+<fieldset><label for="fleet">Batteries in the market: <span id="gw">3.0</span> GW</label><input id="fleet" type="range" min="0" max="8" step="0.1" value="3"></fieldset>
+<fieldset><legend>Storage duration</legend><div class="seg" id="dur"><button class="btn" data-d="1" aria-pressed="false">1 h</button><button class="btn on" data-d="2" aria-pressed="true">2 h</button><button class="btn" data-d="4" aria-pressed="false">4 h</button></div></fieldset>
+<button class="btn" id="play">Pause</button></div>
+<div><svg id="chart" role="img" aria-label="Hourly electricity prices over one day, before and after batteries join the market"></svg>
+<div class="out"><div><b id="gap"></b><span>gap between the highest and lowest price of the day, per MWh</span></div><div><b id="earn"></b><span>daily margin per MW, compared with the first battery to enter</span></div></div>
+<p style="font-size:14.5px;margin-top:18px">Illustrative model with invented prices, one cycle a day, a linear price response and 88% round-trip efficiency. It is a teaching aid, not a research result.</p></div></div></section>
+
+<style>
+.int{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 32px;margin-top:40px}.int svg{width:100%;aspect-ratio:320/190;background:var(--deep);border-radius:4px;margin-bottom:16px}.int p{margin-top:6px;color:#c3d0ea}
+.int text{font:600 13px Archivo,Arial,sans-serif;fill:#fff}.top{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+@media(max-width:900px){.int{grid-template-columns:1fr 1fr;gap:32px 20px}}@media(max-width:600px){.int{grid-template-columns:1fr}}
+</style>
+<section class="band dark" id="research"><div class="in"><div class="top"><div><h2>Research interests</h2><p class="lead dim">My main question is whether large-scale storage can pay for itself in electricity markets, looking at investment costs, revenues, profitability and price cannibalisation.</p></div><button class="btn" id="motion">Pause graphics</button></div>
+<div class="int">
+<article><svg data-g="storage" viewBox="0 0 320 190" role="img" aria-label="Animation: a battery charges from wind power, then supplies homes"></svg><h3>Large-scale energy storage</h3><p>Grid-connected batteries that move energy from hours of surplus to hours of need.</p></article>
+<article><svg data-g="market" viewBox="0 0 320 190" role="img" aria-label="Animation: the market price rises and falls as demand moves along the supply curve"></svg><h3>Electricity markets</h3><p>How prices form, and which revenues a storage owner can reach.</p></article>
+<article><svg data-g="cash" viewBox="0 0 320 190" role="img" aria-label="Animation: yearly income gradually pays back an investment"></svg><h3>Techno-economic assessment</h3><p>Weighing investment cost against yearly income over the life of a project.</p></article>
+<article><svg data-g="cannibal" viewBox="0 0 320 190" role="img" aria-label="Animation: the daily price curve flattens as batteries are added"></svg><h3>Price cannibalisation</h3><p>How each new battery narrows the price gap that all of them earn from.</p></article>
+<article><svg data-g="grid" viewBox="0 0 320 190" role="img" aria-label="Animation: power flows between solar, wind, a battery, homes and an electric car"></svg><h3>Smart grids and renewables</h3><p>Microgrids, voltage control and flexible demand around variable generation.</p></article>
+<article><svg data-g="forecast" viewBox="0 0 320 190" role="img" aria-label="Animation: a demand curve moves past with a dashed forecast ahead of it"></svg><h3>AI for energy forecasting</h3><p>Machine learning on demand and weather data to support better decisions.</p></article>
+</div></div></section>
+
+<style>
+.sch{margin:0;background:#eef2fa;padding:18px 14px;border-radius:4px}.sch svg{width:100%;max-width:440px;margin:auto}.sch text{font:600 13px Archivo,Arial,sans-serif}.list .sch{margin-bottom:20px}
+.fl{stroke-dasharray:7 4;animation:fl .9s linear infinite}@keyframes fl{to{stroke-dashoffset:-11}}.trk{transform-origin:74px 96px;animation:trk 9s ease-in-out infinite alternate}@keyframes trk{from{transform:rotate(-32deg)}to{transform:rotate(32deg)}}.halt .fl,.halt .trk,.halt .trav{animation-play-state:paused}
+.feat{margin-top:20px}.feat article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:20px clamp(24px,5vw,72px);padding:34px 0;border-bottom:1px solid var(--line)}.feat h3{font-size:24px}.feat p{margin-top:10px}
+.kind{font-size:14.5px;color:var(--soft);margin-top:6px!important}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:22px!important}
+.steps li{position:relative;padding:26px 12px 0 0;font-size:14.5px;line-height:1.35;color:var(--soft)}.steps b{display:block;color:var(--ink);font-size:16px;margin-bottom:3px}
+.steps li::before{content:"";position:absolute;top:6px;left:0;right:0;height:3px;background:var(--navy)}.steps li::after{content:"";position:absolute;top:0;left:0;width:15px;height:15px;border-radius:50%;background:var(--navy)}.steps li:last-child::before{right:auto;width:15px}.steps li:last-child::after{background:var(--amber);box-shadow:0 0 0 3px var(--navy)}
+@media(max-width:860px){.feat article{grid-template-columns:1fr}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}.steps li{padding:0 0 16px 32px}.steps li::before{top:6px;bottom:-6px;left:6px;right:auto;width:3px;height:auto}.steps li:last-child::before{display:none}.steps li::after{top:4px}}
+</style>
+<section class="band" id="featured"><div class="in"><h2>Selected projects</h2><p class="lead dim">Six projects, each with a schematic and the steps behind it.</p><div class="feat" id="feat"></div><p style="margin-top:32px"><a class="btn solid" href="#projects">Browse all 19 projects</a></p></div></section>
+
+<style>
+.rows>div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:6px 32px;padding:24px 0;border-top:1px solid var(--line)}.rows time{color:var(--soft)}.rows ul{margin-top:10px}.rows li,.dots li{padding-left:18px;position:relative;margin-top:5px}.rows li::before,.dots li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;background:var(--amber)}
+.rows{margin-top:32px}@media(max-width:640px){.rows>div{grid-template-columns:1fr}}
+</style>
+<section class="band" id="experience" style="background:#eef2fa"><div class="in"><h2>Experience</h2><div class="rows">
+<div><time>Sep 2023 – Jul 2024</time><div><h3>Outside Plant Aerial Designer</h3><p class="dim">Roehampton-Bangla Communications, Sylhet, Bangladesh</p><ul><li>Designed overhead telecommunications pole-line networks with QGIS, Quickpole and LiDAR, following Canadian CSA standards.</li><li>Delivered more than 10 permit-ready aerial designs for clients including Xplore and Tundra.</li></ul></div></div>
+<div><time>Dec 2021</time><div><h3>Industrial training in electrical engineering and instrumentation</h3><p class="dim">Training Institute for Chemical Industries, Narsingdi, Bangladesh</p><ul><li>Worked with electrical switching, protection systems and protective relays.</li><li>Studied PLC-based industrial automation and control.</li><li>Gained hands-on exposure to generator synchronisation, load sharing and instrumentation.</li></ul></div></div></div></div></section>
+
+<style>
+.route{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:44px 0 56px;position:relative}
+.route>div{padding:34px 28px 0 0;position:relative}.route>div::before{content:"";position:absolute;top:8px;left:0;right:0;border-top:3px dashed #5676b4}.route>div:nth-of-type(3)::before{display:none}.route>div::after{content:"";position:absolute;top:0;left:0;width:19px;height:19px;border-radius:50%;background:var(--amber)}
+.route h3{font-size:clamp(24px,3vw,34px)}.route p{margin-top:6px}.trav{position:absolute;top:3px;width:13px;height:13px;border-radius:50%;background:#fff;z-index:1;animation:go 9s ease-in-out infinite}
+@keyframes go{0%,8%{left:3px}42%,54%{left:calc(33.33% + 3px)}88%,100%{left:calc(66.66% + 3px)}}
+.dark .rows>div{border-color:#36508a}.dark .rows time{color:#c3d0ea}
+@media(max-width:720px){.route{grid-template-columns:1fr;gap:28px}.route>div{padding:0 0 0 38px}.route>div::before{top:8px;bottom:-34px;left:8px;right:auto;border-top:0;border-left:3px dashed #5676b4}.route>div::after{top:7px}.trav{display:none}}
+</style>
+<section class="band dark" id="education"><div class="in"><h2>Education</h2><p class="lead dim">Erasmus Mundus Joint Master in Smart Cities and Communities (SMACCs), since September 2025. One programme, three countries.</p>
+<div class="route"><i class="trav" aria-hidden="true"></i>
+<div><h3>Vaasa, Finland</h3><p><b>Smart Grid Solutions</b><br>University of Vaasa<br>Sep – Dec 2025, 30 ECTS</p><p class="dim">Smart Grids and Microgrids, Battery Energy Storage, Energy Storage and Conversion, Distributed Energy Generation, Power Electronic Technologies</p></div>
+<div><h3>Thessaloniki, Greece</h3><p><b>Information and Communication Technologies</b><br>International Hellenic University<br>Feb – Jul 2026, 30 ECTS</p><p class="dim">Internet of Things, Big Data and Cloud Computing, Data Mining, Software Development Methodologies, Mobile Application Development</p></div>
+<div><h3>Bilbao, Spain</h3><p><b>Energy Efficiency in Buildings</b><br>University of the Basque Country (UPV/EHU)<br>Sep – Dec 2026, 30 ECTS</p><p class="dim">Renewable Energy in Buildings, High Performance HVAC Systems, LCA and Sustainability, Building Energy Simulation, Strategies and Roadmaps on Energy and Climate</p></div></div>
+<div class="rows"><div><time>Feb 2018 – Apr 2023</time><div><h3>B.Sc. (Engg.) in Electrical and Electronic Engineering</h3><p>Shahjalal University of Science and Technology, Sylhet, Bangladesh</p><p class="dim">Degree with distinction. CGPA 3.84/4.00.</p></div></div></div></div></section>
+
+<style>.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);margin-top:32px}.two h3{margin-bottom:8px}.two p+p{margin-top:8px}@media(max-width:760px){.two{grid-template-columns:1fr}}
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 40px;margin-top:32px}.sk h3{margin-bottom:8px;font-size:18px}.lang{margin-top:44px;padding-top:28px;border-top:3px solid var(--navy)}.lang b{display:block;font-size:26px;font-stretch:118%;line-height:1.2}@media(max-width:760px){.sk{grid-template-columns:1fr 1fr}.lang{grid-template-columns:1fr;gap:14px}}@media(max-width:480px){.sk{grid-template-columns:1fr}}</style>
+<section class="band" id="publications"><div class="in"><h2>Publications</h2><p class="lead dim">Research in deep learning for medical images. The same skills in building and testing models carry over to energy data.</p><div class="two">
+<article><h3>An automated approach for the kidney segmentation and detection of kidney stones on computed tomography using YOLO algorithms</h3><p>S. F. Rabby, F. Hossain, S. C. Das, I. Rahman, <b>S. Das</b>, J. A. Soeb, M. F. Jubaye</p><p class="dim">Journal of Ideas in Health, vol. 6, no. 4, pp. 963–970, 2023</p><p><a href="https://doi.org/10.47108/jidhealth.Vol6.Iss4.313">doi.org/10.47108/jidhealth.Vol6.Iss4.313</a></p></article>
+<article><h3>Deep Learning-Assisted MRI Image Segmentation and Classification for Precise Brain Tumor Analysis</h3><p><b>S. Das</b> with co-authors</p><p class="dim">ISCON 2023, IEEE. Paper presented at GLA University, India, 3–4 March 2023</p><p><a href="https://doi.org/10.1109/ISCON57294.2023.10111960">doi.org/10.1109/ISCON57294.2023.10111960</a></p></article></div></div></section>
+
+<section class="band" id="skills" style="background:#eef2fa"><div class="in"><h2>Skills and languages</h2><div class="sk">
+<div><h3>Programming and data</h3><p>Python, MATLAB, Kotlin, PySpark, Spark SQL, Databricks, RapidMiner</p></div><div><h3>Machine learning</h3><p>Scikit-learn, TensorFlow/Keras, XGBoost, LightGBM, time-series forecasting</p></div><div><h3>Power and grid simulation</h3><p>Simulink, Simscape, PSCAD, LTspice</p></div><div><h3>Buildings and energy systems</h3><p>DesignBuilder, OpenPlan, PVGIS, openLCA</p></div><div><h3>Cloud, IoT and apps</h3><p>Google Cloud, REST APIs, Raspberry Pi, ThingSpeak, Android Studio</p></div><div><h3>Mapping and documents</h3><p>QGIS, LaTeX, MS Office, Google Workspace</p></div></div>
+<div class="sk lang"><div><b>Bengali</b>Native</div><div><b>English</b>Fluent</div><div><b>Hindi / Urdu</b>Conversational</div></div></div></section>
+
+<style>
+.ev{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:0;margin-top:32px}.ev article{padding:clamp(24px,3vw,38px)}.ev .big{background:var(--navy);color:#fff;grid-row:span 2}.ev .big h3{font-size:clamp(26px,3.2vw,38px)}.ev p{margin-top:12px}.ev .b{background:var(--amber)}.ev .c{background:#dfe8f8}
+@media(max-width:760px){.ev{grid-template-columns:1fr}}
+.sub{margin:clamp(48px,6vw,76px) 0 0;font-size:28px}
+.mo{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:24px;padding-bottom:12px}.mo figure{flex:0 0 min(300px,78%);scroll-snap-align:start;margin:0}.mo .ph,.mo img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#dfe8f8;display:grid;place-items:center;color:#3f5583;font-size:15px}.mo figcaption{font-size:15px;margin-top:8px;color:var(--soft)}
+</style>
+<section class="band" id="activities"><div class="in"><h2>Schools, events and training</h2><div class="ev">
+<article class="big"><h3>Smart City Expo World Congress</h3><p>Barcelona, Spain. Five-day visit</p><p>I spent five days in Barcelona for one of the world’s largest gatherings on urban innovation. It put my coursework beside the real market: how cities describe their problems, how companies answer them, and where energy, mobility and data meet.</p><p>What stayed with me is that good technology is only part of the work. A solution also needs a clear owner, a business case and people willing to use it. I carry that view into my interest in the economics of energy storage.</p></article>
+<article class="b"><h3>SMACCs Winter School</h3><p>University of Vaasa, Finland, 12–16 January 2026</p><p>Smart city development with industry and academia, through expert lectures, company visits and professional development workshops. <a href="https://www.uwasa.fi/en/newshub/news/erasmus-mundus-students-gain-real-world-insights-smart-cities-and-communities-winter-school-vaasa">University article</a></p></article>
+<article class="c"><h3>SMACCs Summer School</h3><p>International Hellenic University, Greece, 29 June – 3 July 2026</p><p>Applied AI for cities, digital twins, building energy management, microgrids and energy forecasting. <a href="https://st.ihu.gr/wp-content/uploads/2026/07/SMACCs_SC_2026_Agenda_final.pdf">Programme (PDF)</a></p></article></div>
+<div class="two" style="margin-top:clamp(48px,6vw,76px)"><div><h3 style="font-size:28px">Online courses</h3><ul class="dots" id="courses"></ul></div>
+<div><h3 style="font-size:28px">Leadership and awards</h3><ul class="dots"><li><b>Associate Member, Robotics Club</b>, 2019–2021. Helped organise workshops and events on robotics and automation for students.</li><li><b>Organizing Member, EEE Association</b>, 2018–2021. Handled design software management.</li><li><b>Erasmus Mundus Scholarship</b>. Fully funded, awarded by the European Union.</li><li><b>B.Sc. degree with distinction</b>. Ranked 4th in the graduating class.</li></ul></div></div>
+<h3 class="sub">Moments</h3><div class="mo" id="moments" tabindex="0" aria-label="Photo gallery"></div><div class="acts" style="margin-top:12px"><button class="btn" id="prev">Previous</button><button class="btn" id="next">Next</button></div></div></section>
+</main>
+
+<main id="all" hidden>
+<style>
+.list article{display:flex;flex-direction:column}.filt{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}.dark .btn.on{background:var(--amber);border-color:var(--amber);color:var(--deep)}
+.list{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(28px,5vw,72px)}.list article{padding:28px 0;border-bottom:1px solid var(--line)}.list p{margin-top:8px}@media(max-width:820px){.list{grid-template-columns:1fr}}
+</style>
+<section class="band dark"><div class="in"><h1 style="font-size:clamp(38px,6vw,64px);font-weight:800">All projects</h1><p class="lead dim">Academic work from my master’s programme, across storage, markets, data, buildings and renewables. The drawings explain the idea of each project and do not show results.</p><div class="filt" id="filt" role="group" aria-label="Filter by theme"></div><button class="btn" id="motion2" style="margin-top:20px">Pause graphics</button></div></section>
+<section class="band" style="padding-top:28px"><div class="in"><p id="count" class="dim" aria-live="polite"></p><div class="list" id="list"></div></div></section>
+</main>
+
+<style>
+.soc{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.soc a{display:grid;place-items:center;width:52px;height:52px;border:2px solid #5676b4;border-radius:4px;color:#fff}.soc svg{width:24px;height:24px;fill:currentColor}.soc a[href]:hover{background:#fff;color:var(--navy);border-color:#fff}
+</style>
+<section class="band dark" id="contact"><div class="in"><h2>Contact</h2><p style="font-size:22px;font-weight:600;margin-top:20px">Srejon Das</p><p style="font-size:18.5px;margin-top:4px"><a href="mailto:srejon.das@outlook.com">srejon.das@outlook.com</a></p><div class="soc" id="soc"></div></div></section>
+<footer class="band" style="background:var(--deep);color:#fff;padding-block:28px"><div class="in top"><span>Copyright © 2026 Srejon Das</span><a href="#top">Back to top</a></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* ---------- content: edit here ---------- */
+const featured=[
+['Battery storage and smart grid control','Individual','Simulated battery charging and grid-connected storage, then studied voltage regulation and fault behaviour in microgrids.',[['Charge','Constant-current and constant-voltage control'],['Connect','Single-stage and two-stage grid systems'],['Regulate','Tap changers and droop control with wind power'],['Test','Faults in grid-connected and islanded modes']],'MATLAB/Simulink, PSCAD'],
+['Electricity demand forecasting on Databricks','Individual','Built an hourly forecasting pipeline for the PJM East region from historical load and weather data.',[['Collect','Load and weather records'],['Prepare','Cleaning and feature engineering in PySpark'],['Train','Ridge, ElasticNet and XGBoost'],['Evaluate','Chronological test against a naive baseline']],'Databricks, Python, PySpark, Spark SQL, XGBoost'],
+['ChargeGuide: smart EV charging decisions','Individual','A cloud tool that uses real-time Finnish grid data to suggest when to charge an electric car.',[['Fetch','Live prices and carbon intensity from public APIs'],['Process','Serverless functions on Google Cloud'],['Decide','Rule-based charging advice'],['Show','Web dashboard']],'Python, Google Cloud Platform, REST APIs'],
+['Retrofitting Otxarkoaga for the energy transition','Group','Contributed to district energy modelling for 16 residential buildings in Bilbao. The selected scenario cut modelled operational CO₂ emissions by 62.1%.',[['Model','16 buildings and their energy use'],['Combine','Retrofit, electric heating, rooftop PV, storage'],['Compare','Costs, energy imports and emissions'],['Select','One combined scenario']],'OpenPlan, energy system scenario modelling'],
+['Analysis of the Finnish electricity market','Individual','Studied how Finland’s electricity market is structured, regulated and priced, and the challenges it faces.',[['Map','Market structure and regulation'],['Examine','Generation mix, consumption and pricing'],['Connect','Cross-border integration'],['Assess','Renewables, flexibility and supply security']],'Market analysis, energy policy analysis'],
+['IoT-based smart solar tracking','Group','Co-developed a single-axis solar tracker with remote performance monitoring.',[['Sense','Light, electrical and environmental sensors'],['Track','Servo motor driven by a Raspberry Pi'],['Send','Data to ThingSpeak'],['Monitor','Dashboard for remote checks']],'Raspberry Pi, Python, ThingSpeak']];
+
+const T=['Storage and grids','Markets and policy','Data and AI','Buildings','Renewables and sustainability'];
+const projects=[
+[0,'Battery Storage and Smart Grid Control','Individual','Simulated battery charging and grid-connected storage systems, and compared faults in grid-connected and islanded microgrids.','MATLAB/Simulink, PSCAD'],
+[0,'Multi-Use of Small-Scale Household Batteries','Individual','Reviewed how home batteries can serve self-consumption, peak shaving, demand response and virtual power plants.','Literature review, comparative analysis'],
+[0,'Voltrix: Intelligent Hybrid Energy Storage Business Model','Group','Contributed to an energy-as-a-service proposal combining hybrid storage, AI-driven energy management and IoT monitoring.','Business model development, hybrid energy storage'],
+[1,'Analysis of the Finnish Electricity Market','Individual','Studied structure, regulation, generation mix and pricing, along with cross-border integration and supply security.','Market analysis, energy policy, data interpretation'],
+[1,'Lakeland Airways Information System','Group','Contributed to the system specification and business case for a proposed integrated airline information system.','UML, requirements engineering, use-case modelling'],
+[2,'AI and Human Behaviour in Residential Demand Response','Individual','Proposed a conceptual Behavioural Digital Twin framework that brings household preferences into flexibility decisions.','Literature review, behavioural modelling'],
+[2,'Residential Electricity Demand Forecasting','Individual','Developed forecasting models for the hourly demand of 21 detached houses in Vaasa.','Python, Scikit-learn, TensorFlow/Keras, XGBoost, LightGBM'],
+[2,'Data Mining for Electricity Load Forecasting in Finland','Group','Analysed 15-minute Finnish demand data from Fingrid and tested several regression methods.','Altair AI Studio (RapidMiner), Fingrid Open Data'],
+[2,'Hourly Electricity Demand Forecasting on Databricks','Individual','Built an hourly forecasting pipeline for PJM East from load and weather data.','Databricks, PySpark, Spark SQL, XGBoost'],
+[2,'ChargeGuide: Smart EV Charging Decisions Using Real-Time Grid Data','Individual','Created a serverless decision-support dashboard using live Finnish prices and grid carbon intensity.','Python, Google Cloud Platform, REST APIs'],
+[4,'IoT-Based Smart Solar Tracking and Remote Energy Monitoring','Group','Developed a single-axis solar tracking prototype with sensors and a remote dashboard.','Raspberry Pi, Python, ThingSpeak'],
+[4,'Hydrogen Energy Systems: Technologies, Applications and Future Opportunities','Individual','Reviewed hydrogen production, storage, transport and use, and developed an indicative deployment roadmap.','Structured literature review, technology comparison'],
+[3,'Retrofitting Otxarkoaga for the Energy Transition','Group','Contributed to district energy scenarios for 16 residential buildings in Bilbao.','OpenPlan, scenario modelling'],
+[3,'Building Energy Performance Modelling and Design Optimisation','Individual and group','Simulated energy demand across Spanish climate zones and evaluated alternative designs in Madrid.','DesignBuilder, building energy simulation'],
+[3,'High-Performance Building Envelope Analysis: The Bullitt Center','Group','Analysed the envelope of a Seattle building and how its design could adapt to Bilbao’s climate.','Thermal analysis, U-value assessment'],
+[3,'Detailed HVAC Modelling for a University Building in Helsinki','Group','Modelled a four-pipe fan coil system with dedicated outdoor-air ventilation, heat recovery and controls.','DesignBuilder, EnergyPlus-based simulation'],
+[4,'Solar Thermal Collector Design and Performance Analysis','Individual','Evaluated a solar collector in Txomin Enea, Donostia, under different temperatures and flow rates.','PVGIS, Microsoft Excel'],
+[4,'Biomass-Based District Heating Proposal for Txomin Enea','Group','Coordinated a district heating proposal and assessed heating and hot water demand.','District heating design, boiler sizing'],
+[4,'Life Cycle Assessment of a Size-5 Football','Group','Carried out a cradle-to-grave assessment comparing manufacturing scenarios in Pakistan and China.','openLCA, ecoinvent, ReCiPe 2016']];
+
+const courses=[['Grid-Scale Battery Energy Storage (BESS): Complete Guide','Udemy','https://www.udemy.com/course/bess_course/'],['Electric Industry Operations and Markets','Duke University, Coursera','https://www.coursera.org/learn/electricity'],['Operations Research (1): Models and Applications','National Taiwan University, Coursera','https://www.coursera.org/learn/operations-research-modeling'],['Introduction to Optimization in Python','DataCamp','https://www.datacamp.com/courses/introduction-to-optimization-in-python'],['Excel Fundamentals','DataCamp','https://www.datacamp.com/tracks/excel-fundamentals']];
+
+/* photos: put the file beside this page and write its name in the first slot, e.g. ['expo.jpg','...'] */
+const moments=[['','Smart City Expo World Congress, Barcelona'],['','SMACCs Winter School, Vaasa'],['','SMACCs Summer School, Thessaloniki'],['','Solar tracker prototype'],['','ISCON 2023 paper presentation, India'],['','Semester in Bilbao']];
+
+$('feat').innerHTML=featured.map(([t,k,d,s,u])=>`<article><div><h3>${esc(t)}</h3><p class="kind">${k} project</p><p>${esc(d)}</p><p class="kind">${esc(u)}</p></div><div><ol class="steps" style="margin:0;padding:0;list-style:none">${s.map(([a,b])=>`<li><b>${a}</b>${esc(b)}</li>`).join('')}</ol></div></article>`).join('');
+$('courses').innerHTML=courses.map(([a,b,c])=>`<li><a href="${c}">${esc(a)}</a><br><span class="dim">${b}</span></li>`).join('');
+$('moments').innerHTML=moments.map(([f,c])=>`<figure>${f?`<img src="${f}" alt="${esc(c)}" loading="lazy">`:'<div class="ph">Photo coming soon</div>'}<figcaption>${esc(c)}</figcaption></figure>`).join('');
+const slide=d=>$('moments').scrollBy({left:d*316,behavior:still?'auto':'smooth'});
+$('prev').onclick=()=>slide(-1);$('next').onclick=()=>slide(1);
+$('moments').onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();slide(d)}};
+
+/* ---------- project schematics, same order as the projects list ---------- */
+const N='#0b1f44',B='#3f78d8',L='#c4d2ea',Y='#ffb52e',R='#d9482b',GR='#2e9e63';
+const t=(x,y,s,a='middle',f=N)=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}">${s}</text>`;
+const bx=(x,y,w,s,f='#fff',c=N)=>{const l=s.split('|'),h=l.length*15+13;return`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="${f}" stroke="${N}" stroke-width="1.8"/>`+l.map((q,i)=>t(x+w/2,y+19+i*15,q,'middle',c)).join('')};
+/* arrow through a list of points; the dashes move in the direction of flow */
+const ar=(p,c=N,still)=>{const n=p.length,[x,y]=p[n-1],[u,v]=p[n-2],a=Math.atan2(y-v,x-u)*180/Math.PI;return`<path class="${still?'':'fl'}" d="M${p.join('L')}" fill="none" stroke="${c}" stroke-width="2.4"/><path d="M1,0L-8,-5V5z" fill="${c}" transform="translate(${x} ${y}) rotate(${a})"/>`};
+const bat=(x,y,w,h,l=.6,c=Y)=>`<rect x="${x+w*.3}" y="${y-5}" width="${w*.4}" height="6" fill="${N}"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="#fff" stroke="${N}" stroke-width="2.4"/><rect x="${x+4}" y="${y+4+(h-8)*(1-l)}" width="${w-8}" height="${(h-8)*l}" fill="${c}"/>`;
+const hs=(x,y,k=1,c=B)=>`<path d="M${x-15*k},${y}v${-17*k}l${15*k},${-13*k}l${15*k},${13*k}v${17*k}z" fill="${c}"/><rect x="${x-5*k}" y="${y-14*k}" width="${10*k}" height="${9*k}" fill="${Y}"/>`;
+const pyl=(x,y,h=52)=>`<path d="M${x-13},${y}L${x},${y-h}L${x+13},${y}M${x-9},${y-h*.32}L${x+6},${y-h*.6}M${x+9},${y-h*.32}L${x-6},${y-h*.6}M${x-16},${y-h*.72}H${x+16}" fill="none" stroke="${N}" stroke-width="2.4"/>`;
+const wnd=(x,y,r=20)=>`<path d="M${x},${y}V${y+r*2}" stroke="${N}" stroke-width="3"/>`+[10,130,250].map(a=>`<path d="M${x},${y}q${r*.22},${-r*.45} 0,${-r}q${-r*.16},${r*.5} 0,${r}" fill="${B}" stroke="${B}" stroke-width="2" transform="rotate(${a} ${x} ${y})"/>`).join('');
+const cyl=(x,y,w,h,c=B)=>`<path d="M${x},${y}v${h}a${w/2},6 0 0 0 ${w},0v${-h}" fill="${c}"/><ellipse cx="${x+w/2}" cy="${y}" rx="${w/2}" ry="6" fill="${L}" stroke="${c}" stroke-width="1.5"/>`;
+const sun=(x,y,r=11)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${Y}"/>`+[...Array(8)].map((_,i)=>`<path d="M${x},${y-r-3}v-5" stroke="${Y}" stroke-width="2.6" transform="rotate(${i*45} ${x} ${y})"/>`).join('');
+const cld=(x,y)=>`<path d="M${x-34},${y+20}a16,16 0 0 1 2,-31a23,23 0 0 1 43,-7a18,18 0 0 1 22,38z" fill="${L}" stroke="${N}" stroke-width="2"/>`;
+const crv=(x,y,w)=>`<path d="M${x},${y+30}V${y-26}M${x},${y+30}H${x+w}" stroke="${N}" stroke-width="2" fill="none"/><path d="M${x+3},${y+14}q${w*.1},-34 ${w*.22},-16t${w*.22},2t${w*.12},-14" fill="none" stroke="${B}" stroke-width="3"/><path d="M${x+3+w*.56},${y-14}q${w*.1},-14 ${w*.2},8t${w*.18},4" fill="none" stroke="${Y}" stroke-width="3.4" stroke-dasharray="5 3"/>`;
+const car=(x,y)=>`<path d="M${x-30},${y}v-13l14,-3 9,-13h25l12,14 9,3v12z" fill="${B}"/><path d="M${x-10},${y-17}l6,-8h18l7,8z" fill="#fff"/><circle cx="${x-15}" cy="${y}" r="7" fill="${N}"/><circle cx="${x+22}" cy="${y}" r="7" fill="${N}"/>`;
+const flat=(x,y,w,h,c=B)=>{let o=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}"/>`;for(let i=x+7;i<x+w-8;i+=15)for(let j=y+9;j<y+h-10;j+=17)o+=`<rect x="${i}" y="${j}" width="8" height="9" fill="#fff"/>`;return o};
+const pv=(x,y,w=40)=>`<path d="M${x},${y}l8,-12h${w-8}l-8,12z" fill="${N}"/><path d="M${x+w*.3},${y}l8,-12M${x+w*.6},${y}l8,-12M${x+4},${y-6}h${w-8}" stroke="#fff" stroke-width="1"/>`;
+const man=(x,y)=>`<circle cx="${x}" cy="${y}" r="7" fill="${N}"/><path d="M${x},${y+7}v20M${x-11},${y+14}h22M${x},${y+27}l-9,15M${x},${y+27}l9,15" stroke="${N}" stroke-width="2.6" fill="none"/>`;
+const SC=[
+()=>bat(14,34,30,46)+t(29,100,'Battery')+ar([[46,57],[66,57]])+bx(68,43,56,'DC–DC')+ar([[126,57],[144,57]])+bx(146,43,56,'DC–AC')+t(135,28,'Two-stage converter')+ar([[204,57],[228,57]])+`<path d="M232,26V132" stroke="${N}" stroke-width="6"/>`+t(232,20,'Bus')+`<path d="M232,57H254M276,57H300M254,57L273,45" stroke="${N}" stroke-width="2.4"/><circle cx="254" cy="57" r="3" fill="${N}"/><circle cx="276" cy="57" r="3" fill="${N}"/>`+pyl(312,86)+t(312,104,'Grid')+t(265,78,'Switch')+wnd(150,108,17)+t(118,132,'Wind')+ar([[162,122],[228,122]],B)+t(170,164,'Switch open: islanded. Closed: grid-connected.'),
+()=>hs(156,112,2)+bat(192,66,24,46)+t(170,132,'Home battery')+bx(6,12,96,'Solar|self-use')+bx(238,12,96,'Peak|shaving')+bx(6,112,96,'Demand|response')+bx(238,112,96,'Virtual|power plant')+ar([[122,66],[105,50]])+ar([[222,66],[236,50]])+ar([[122,104],[105,122]])+ar([[222,104],[236,122]]),
+()=>bat(12,40,26,46,.8)+bat(44,40,26,46,.45,GR)+t(6,108,'Hybrid storage','start')+ar([[74,62],[104,62]])+bx(106,40,112,'AI energy|management')+ar([[220,54],[270,54]])+t(245,44,'Energy')+ar([[270,76],[220,76]],GR)+t(245,96,'Fee',undefined,GR)+hs(300,86,1.5)+t(300,108,'Customer')+bx(100,128,124,'IoT monitoring',L)+ar([[162,126],[162,86]],B)+ar([[42,114],[42,142],[98,142]],B),
+()=>bx(115,8,110,'Regulation',L)+ar([[170,38],[170,56]],N,1)+wnd(26,46,15)+cyl(46,58,20,24,N)+t(6,102,'Generation','start')+ar([[76,74],[104,74]])+bx(106,58,128,'Electricity|market',Y)+ar([[236,74],[268,74]])+hs(290,88)+flat(309,48,26,40)+t(334,107,'Consumers','end')+bx(90,132,160,'Neighbouring markets')+ar([[158,103],[158,130]],B)+ar([[182,130],[182,103]],B)+t(194,121,'Trade','start',B),
+()=>man(24,50)+t(4,34,'Stakeholders','start')+`<rect x="100" y="22" width="126" height="138" rx="4" fill="#fff" stroke="${N}" stroke-width="2"/>`+t(163,15,'Information system')+['Requirements','Processes','Marketing'].map((s,i)=>`<path d="M40,64L109,${46+i*44}" stroke="${N}" stroke-width="1.6"/><ellipse cx="163" cy="${46+i*44}" rx="54" ry="17" fill="${L}" stroke="${N}" stroke-width="1.6"/>`+t(163,51+i*44,s)).join('')+ar([[228,90],[250,90]])+bx(252,42,84,'System|spec')+bx(252,96,84,'Business|case'),
+()=>hs(48,82,1.9)+t(48,102,'Household')+ar([[82,44],[122,34]],B)+t(98,24,'Habits',undefined,B)+bx(124,14,132,'Behavioural|Digital Twin',Y)+ar([[258,36],[296,36],[296,76]])+bx(256,78,78,'AI|decision')+ar([[294,122],[294,146],[48,146],[48,110]],GR)+t(172,138,'Flexible demand',undefined,GR),
+()=>[...Array(21)].map((_,i)=>hs(16+i%5*18,44+Math.floor(i/5)*21,.5)).join('')+t(6,156,'21 houses','start')+ar([[100,78],[118,78]])+bx(120,16,96,'Regression')+bx(120,62,96,'Ensemble')+bx(120,108,96,'LSTM, GRU',Y)+ar([[218,78],[236,78]])+crv(242,82,92)+t(288,134,'Hourly demand')+t(168,156,'Models'),
+()=>cyl(14,46,62,52)+t(45,76,'15 min',undefined,'#fff')+t(45,126,'Fingrid data')+ar([[80,72],[104,72]])+[0,1,2,3].map(i=>[0,1,2,3].map(j=>`<rect x="${108+j*23}" y="${36+i*20}" width="20" height="15" fill="${i===j?Y:L}"/>`).join('')).join('')+t(153,134,'Cross-validation')+ar([[204,72],[226,72]])+`<path d="M282,38L254,72M282,38L310,72M254,72L240,104M254,72L268,104M310,72L296,104M310,72L324,104" stroke="${N}" stroke-width="2.2"/>`+[[282,38],[254,72],[310,72]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="9" fill="${B}"/>`).join('')+[240,268,296,324].map(x=>`<rect x="${x-8}" y="98" width="16" height="14" fill="${GR}"/>`).join('')+t(282,134,'Tree models'),
+()=>cyl(10,24,48,24)+t(72,42,'Load','start')+cyl(10,84,48,24,GR)+t(72,102,'Weather','start')+ar([[62,54],[62,70],[128,70]])+bx(130,48,82,'PySpark|features')+ar([[214,70],[236,70]])+crv(244,66,90)+t(289,118,'Forecast')+`<rect x="80" y="130" width="130" height="16" fill="${L}"/><rect x="210" y="130" width="50" height="16" fill="${Y}"/>`+t(145,143,'Train')+t(235,143,'Test')+ar([[80,158],[260,158]],N,1)+t(268,162,'Time','start'),
+()=>bx(6,24,98,'Live price')+bx(6,94,98,'CO₂ intensity')+ar([[106,38],[134,58]])+ar([[106,108],[134,88]])+cld(168,70)+t(168,70,'Serverless')+t(168,85,'rules')+t(168,116,'Google Cloud')+ar([[206,70],[230,70]])+`<rect x="234" y="24" width="100" height="58" rx="4" fill="${N}"/><circle cx="250" cy="42" r="6" fill="${GR}"/><circle cx="250" cy="64" r="6" fill="${Y}"/>`+t(264,47,'Charge','start','#fff')+t(264,69,'Wait','start','#fff')+car(284,128)+t(284,158,'EV driver'),
+()=>`<path d="M22,62A62,62 0 0 1 126,62" fill="none" stroke="${L}" stroke-width="3" stroke-dasharray="4 5"/><g class="trk">${sun(74,32,9)}<rect x="40" y="86" width="68" height="9" fill="${N}"/><rect x="69" y="78" width="10" height="8" fill="${GR}"/></g><path d="M74,95V138M52,138H96" stroke="${N}" stroke-width="5"/><circle cx="74" cy="96" r="7" fill="${Y}" stroke="${N}" stroke-width="2"/>`+t(74,158,'Panel, sensors, servo')+ar([[84,112],[150,112]])+bx(152,90,82,'Raspberry|Pi')+ar([[193,88],[193,62],[226,46]],B)+cld(270,40)+t(271,45,'ThingSpeak')+ar([[278,64],[278,90]],B)+bx(244,92,90,'Dashboard')+`<path d="M256,140l14,-10 14,6 14,-9 18,7" stroke="${B}" stroke-width="3" fill="none"/>`,
+()=>['Produce','Store','Transport','Use'].map((s,i)=>`<circle cx="${42+i*85}" cy="70" r="32" fill="#fff" stroke="${N}" stroke-width="2"/>`+t(42+i*85,124,s)+(i<3?ar([[76+i*85,70],[92+i*85,70]],B):'')).join('')+`<rect x="24" y="60" width="36" height="26" fill="${L}" stroke="${N}" stroke-width="1.6"/><path d="M34,50V78M50,50V78" stroke="${N}" stroke-width="4"/>`+`<rect x="106" y="58" width="42" height="24" rx="12" fill="${B}"/>`+t(127,75,'H₂',undefined,'#fff')+`<rect x="188" y="58" width="32" height="18" rx="8" fill="${B}"/><path d="M222,62h8l6,8v8h-14z" fill="${N}"/><circle cx="196" cy="82" r="5" fill="${N}"/><circle cx="228" cy="82" r="5" fill="${N}"/>`+`<path d="M277,86V60l11,8v-8l11,8V50h9v36z" fill="${N}"/>`+t(170,20,'Hydrogen value chain')+t(170,156,'Compared by performance, cost and sector fit'),
+()=>`<path d="M0,132H340" stroke="${N}" stroke-width="2"/>`+[70,126,182].map((x,i)=>`<rect x="${x-5}" y="${48+i%2*14}" width="52" height="${84-i%2*14}" fill="${GR}"/>`+flat(x,52+i%2*14,42,80-i%2*14)+pv(x+1,48+i%2*14,42)).join('')+sun(28,28,10)+t(148,24,'Rooftop PV')+t(6,92,'Insulated','start')+t(6,107,'walls','start')+bat(256,86,26,46)+t(269,72,'Storage')+`<rect x="296" y="102" width="36" height="30" rx="3" fill="#fff" stroke="${N}" stroke-width="2"/><circle cx="314" cy="117" r="10" fill="${L}"/><path d="M314,109v16M306,117h16" stroke="${N}" stroke-width="2"/>`+ar([[284,117],[295,117]],B,1)+t(170,154,'Existing blocks, retrofitted and electrified')+t(334,94,'Heating','end'),
+()=>`<path d="M112,132V62l54,-26 54,26v70z" fill="${B}"/><path d="M166,36l54,26v70h-54z" fill="${N}"/><rect x="124" y="74" width="30" height="24" fill="${L}"/><rect x="124" y="106" width="30" height="18" fill="${L}"/><rect x="178" y="74" width="32" height="24" fill="${Y}"/><path d="M118,70h42" stroke="${GR}" stroke-width="5"/>`+sun(56,26,10)+t(6,78,'Shading','start')+ar([[60,74],[114,71]],N,1)+t(6,112,'Glazing','start')+ar([[58,108],[120,96]],N,1)+t(334,70,'Lighting','end')+ar([[280,68],[214,82]],N,1)+t(334,106,'Ventilation','end')+ar([[262,102],[224,112]],B)+`<circle cx="284" cy="26" r="13" fill="#fff" stroke="${N}" stroke-width="2"/><path d="M284,15l5,12h-10z" fill="${R}"/>`+t(304,31,'North','start')+t(170,156,'Geometry and orientation tested in simulation'),
+()=>`<rect x="132" y="22" width="22" height="116" fill="${N}"/><rect x="154" y="22" width="34" height="116" fill="${Y}"/><rect x="188" y="22" width="10" height="116" fill="${L}"/><path d="M154,30l34,8 -34,8 34,8 -34,8 34,8" stroke="#fff" stroke-width="2" fill="none"/><rect x="132" y="84" width="66" height="8" fill="${R}"/><rect x="132" y="104" width="66" height="34" fill="#fff"/><path d="M158,104v34M168,104v34" stroke="${B}" stroke-width="4"/>`+t(6,34,'Outdoor','start')+t(334,34,'Indoor','end')+ar([[232,60],[92,60]],R)+t(334,64,'Heat loss','end')+t(334,92,'Thermal bridge','end')+ar([[238,88],[202,88]],N,1)+sun(28,122,9)+ar([[46,122],[236,122]],Y)+t(334,126,'Solar gain','end')+t(166,158,'Wall, insulation, glazing'),
+()=>bx(6,18,72,'Boiler',Y)+bx(6,78,72,'Chiller',L)+ar([[80,26],[162,26]],R)+ar([[162,40],[80,40]],'#eb9a87')+ar([[80,86],[136,86],[136,54],[162,54]],B)+ar([[162,66],[148,66],[148,100],[80,100]],'#8fb1ea')+`<rect x="164" y="16" width="58" height="58" rx="4" fill="#fff" stroke="${N}" stroke-width="2"/><circle cx="193" cy="45" r="4" fill="${N}"/>`+[0,120,240].map(a=>`<ellipse cx="193" cy="33" rx="6" ry="10" fill="${B}" transform="rotate(${a} 193 45)"/>`).join('')+t(193,92,'Fan coil')+ar([[224,45],[258,45]])+`<rect x="260" y="16" width="74" height="116" fill="#fff" stroke="${N}" stroke-width="2.4"/>`+t(297,79,'Room')+bx(98,114,128,'Outdoor-air unit',L)+ar([[228,122],[258,122]],GR)+ar([[60,128],[96,128]],GR)+t(6,133,'Fresh air','start',GR)+t(170,162,'Four pipes: heating and cooling, supply and return'),
+()=>sun(36,28,12)+[0,1,2].map(i=>ar([[60+i*20,24+i*4],[84+i*20,56-i*8]],Y)).join('')+`<path d="M60,128L148,46" stroke="${N}" stroke-width="16"/><path d="M64,124L144,50" stroke="${B}" stroke-width="7"/><path d="M50,136H160" stroke="${N}" stroke-width="2"/><path d="M142,56V136" stroke="${N}" stroke-width="4"/>`+ar([[156,42],[190,42],[238,42]],R)+t(196,33,'Hot out',undefined,R)+cyl(242,32,54,86,R)+`<path d="M242,78h54v40a27,6 0 0 1 -54,0z" fill="${B}"/>`+ar([[240,108],[180,108],[180,118],[78,118]],B)+t(210,100,'Cold in',undefined,B)+t(269,146,'Water store')+t(100,156,'Collector'),
+()=>`<path d="M8,104l26,-34 26,34z" fill="#a8703a"/><path d="M20,94h10M32,84h8M36,98h12" stroke="#fff" stroke-width="2.5"/>`+t(6,124,'Biomass','start')+ar([[62,90],[80,90]])+`<path d="M130,60V26h11v34" fill="${N}"/>`+`<rect x="82" y="58" width="66" height="48" rx="4" fill="${N}"/><path d="M115,98c-15,-3 -13,-18 -1,-30c2,8 15,14 9,25c-1,3 -4,5 -8,5z" fill="${Y}"/>`+t(115,124,'Boiler')+ar([[150,82],[168,82]],R)+cyl(170,54,34,48,R)+t(187,124,'Heat store')+ar([[206,66],[240,66]],R)+ar([[240,94],[206,94]],B)+flat(244,46,38,58)+flat(290,60,38,44)+t(286,124,'Homes')+t(170,154,'District network: hot supply, cooler return'),
+()=>`<circle cx="170" cy="86" r="27" fill="#fff" stroke="${N}" stroke-width="2.4"/><path d="M170,74l11,8 -4,13h-14l-4,-13z" fill="${N}"/><path d="M170,74V60M181,82l14,-5M177,95l8,14M163,95l-8,14M159,82l-14,-5" stroke="${N}" stroke-width="2.4"/>`+bx(6,18,92,'Materials')+bx(118,10,104,'Production',Y)+bx(242,18,92,'Transport')+bx(214,122,78,'Use')+bx(48,122,92,'End of life')+ar([[100,30],[116,26]])+ar([[224,26],[240,30]])+ar([[288,48],[288,84],[264,120]])+ar([[212,136],[142,136]])];
+
+const fig=(i)=>`<figure class="sch"><svg viewBox="0 0 340 170" role="img" aria-label="Schematic of ${esc(projects[i][1])}">${SC[i]()}</svg></figure>`;
+$('feat').querySelectorAll('.steps').forEach((e,i)=>e.insertAdjacentHTML('beforebegin',fig([0,8,9,12,3,10][i])));
+
+/* CV: replace the PDF beside this page to update it. On claude.ai the viewer saves the file; elsewhere it is a normal download link. */
+$('cv').onclick=async e=>{if(!window.claude?.use)return;e.preventDefault();const say=m=>{$('cv').textContent=m;setTimeout(()=>$('cv').textContent='Download my CV',2600)};
+try{const d=await window.claude.use('downloads');if(!d)return say('Not available here');const r=await fetch('Srejon_Das_CV.pdf');if(!r.ok)throw 0;await d.save({filename:'Srejon_Das_CV.pdf',data:await r.blob()})}catch{say('Download not saved')}};
+
+/* profile links: paste each public address in the second slot. Icons: Font Awesome Free, CC BY 4.0 */
+const links=[
+["Facebook", "", "0 0 512 512", "M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5V334.2H141.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H287V510.1C413.8 494.8 512 386.9 512 256h0z"],
+["ResearchGate", "", "0 0 448 512", "M0 32v448h448V32H0zm262.2 334.4c-6.6 3-33.2 6-50-14.2-9.2-10.6-25.3-33.3-42.2-63.6-8.9 0-14.7 0-21.4-.6v46.4c0 23.5 6 21.2 25.8 23.9v8.1c-6.9-.3-23.1-.8-35.6-.8-13.1 0-26.1.6-33.6.8v-8.1c15.5-2.9 22-1.3 22-23.9V225c0-22.6-6.4-21-22-23.9V193c25.8 1 53.1-.6 70.9-.6 31.7 0 55.9 14.4 55.9 45.6 0 21.1-16.7 42.2-39.2 47.5 13.6 24.2 30 45.6 42.2 58.9 7.2 7.8 17.2 14.7 27.2 14.7v7.3zm22.9-135c-23.3 0-32.2-15.7-32.2-32.2V167c0-12.2 8.8-30.4 34-30.4s30.4 17.9 30.4 17.9l-10.7 7.2s-5.5-12.5-19.7-12.5c-7.9 0-19.7 7.3-19.7 19.7v26.8c0 13.4 6.6 23.3 17.9 23.3 14.1 0 21.5-10.9 21.5-26.8h-17.9v-10.7h30.4c0 20.5 4.7 49.9-34 49.9zm-116.5 44.7c-9.4 0-13.6-.3-20-.8v-69.7c6.4-.6 15-.6 22.5-.6 23.3 0 37.2 12.2 37.2 34.5 0 21.9-15 36.6-39.7 36.6z"],
+["ORCID", "", "0 0 512 512", "M294.75 188.19h-45.92V342h47.47c67.62 0 83.12-51.34 83.12-76.91 0-41.64-26.54-76.9-84.67-76.9zM256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8zm-80.79 360.76h-29.84v-207.5h29.84zm-14.92-231.14a19.57 19.57 0 1 1 19.57-19.57 19.64 19.64 0 0 1-19.57 19.57zM300 369h-81V161.26h80.6c76.73 0 110.44 54.83 110.44 103.85C410 318.39 368.38 369 300 369z"],
+["Google Scholar", "", "0 0 512 512", "M390.9 298.5c0 0 0 .1 .1 .1c9.2 19.4 14.4 41.1 14.4 64C405.3 445.1 338.5 512 256 512s-149.3-66.9-149.3-149.3c0-22.9 5.2-44.6 14.4-64h0c1.7-3.6 3.6-7.2 5.6-10.7c4.4-7.6 9.4-14.7 15-21.3c27.4-32.6 68.5-53.3 114.4-53.3c33.6 0 64.6 11.1 89.6 29.9c9.1 6.9 17.4 14.7 24.8 23.5c5.6 6.6 10.6 13.8 15 21.3c2 3.4 3.8 7 5.5 10.5zm26.4-18.8c-30.1-58.4-91-98.4-161.3-98.4s-131.2 40-161.3 98.4L0 202.7 256 0 512 202.7l-94.7 77.1z"],
+["LinkedIn", "https://linkedin.com/in/srejondas", "0 0 448 512", "M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"],
+["GitHub", "", "0 0 496 512", "M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"]];
+$('soc').innerHTML=links.map(([n,u,b,d])=>`<a ${u?`href="${u}" aria-label="${n}" title="${n}"`:`role="img" aria-label="${n}, link coming soon" title="${n}, link coming soon"`}><svg viewBox="${b}" aria-hidden="true"><path d="${d}"/></svg></a>`).join('');
+
+/* project filter */
+let pick=-1;
+const list=()=>{const r=projects.filter(p=>pick<0||p[0]===pick);
+$('filt').innerHTML=['All',...T].map((n,i)=>`<button class="btn${i-1===pick?' on':''}" data-i="${i-1}" aria-pressed="${i-1===pick}">${n}</button>`).join('');
+$('count').textContent=`${r.length} project${r.length>1?'s':''}`;
+$('list').innerHTML=r.map(([t,n,k,d,u])=>`<article>${fig(projects.findIndex(p=>p[1]===n))}<h3>${esc(n)}</h3><p class="kind">${T[t]}, ${k.toLowerCase()} project</p><p>${esc(d)}</p><p class="kind">${esc(u)}</p></article>`).join('')};
+$('filt').onclick=e=>{const b=e.target.closest('button');if(b){pick=+b.dataset.i;list();$('filt').querySelector('.on').focus()}};list();
+
+/* two pages in one file, chosen by the link hash */
+const route=()=>{const h=location.hash.slice(1),all=h==='projects',was=$('home').hidden;
+$('home').hidden=all;$('all').hidden=!all;$('nav').classList.remove('open');$('menu').setAttribute('aria-expanded','false');
+document.querySelectorAll('nav a').forEach(a=>all&&a.hash==='#projects'?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+if(all)scrollTo({top:0,behavior:'instant'});else if(was&&h)$(h)?.scrollIntoView({behavior:'instant'});draw()};
+$('menu').onclick=()=>$('menu').setAttribute('aria-expanded',$('nav').classList.toggle('open'));
+$('nav').onclick=e=>{if(e.target.closest('a'))$('nav').classList.remove('open')};
+
+/* ---------- market simulator ---------- */
+const base=[48,42,38,35,36,44,68,96,108,92,70,50,38,30,28,36,58,92,124,132,118,92,70,56],K=9,EFF=.88;
+const clip=(x,m)=>Math.max(0,Math.min(m,x)),sum=a=>a.reduce((x,y)=>x+y,0);
+const fill=(sign,P,need)=>{let lo=0,hi=400,q;for(let i=0;i<50;i++){const m=(lo+hi)/2;q=base.map(p=>clip(sign*(m-p)/K,P));(sum(q)>need)===(sign>0)?hi=m:lo=m}return{q,level:(lo+hi)/2}};
+/* one cycle a day; stop when the marginal spread no longer covers losses */
+const market=(P,D)=>{if(P<=0)return{p:base,c:base.map(()=>0),d:base.map(()=>0)};
+const at=E=>{const a=fill(1,P,E),b=fill(-1,P,E*EFF);return{a,b,ok:b.level*EFF>=a.level}};
+let r=at(P*D);if(!r.ok){let lo=0,hi=P*D;for(let i=0;i<30;i++){const m=(lo+hi)/2;at(m).ok?lo=m:hi=m}r=at(lo)}
+return{c:r.a.q,d:r.b.q,p:base.map((p,i)=>p+K*(r.a.q[i]-r.b.q[i]))}};
+const margin=(P,D)=>{const m=market(P,D);return sum(m.p.map((p,i)=>p*(m.d[i]-m.c[i])))/P};
+let P=3,D=2,auto=!still,dir=1;
+function draw(){const s=$('chart'),W=s.clientWidth,H=s.clientHeight;if(!W)return;
+const m=market(P,D),L=34,B=26,top=22,w=(W-L)/24,y=v=>H-B-v/140*(H-B-top);
+s.setAttribute('viewBox',`0 0 ${W} ${H}`);
+let g=[0,50,100].map(v=>`<line x1="${L}" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="#071531" stroke-opacity=".25"/><text x="0" y="${y(v)+4}">€${v}</text>`).join('');
+m.p.forEach((p,i)=>{const c=m.c[i]>.01,d=m.d[i]>.01;g+=`<rect x="${L+i*w+1.5}" y="${y(p)}" width="${w-3}" height="${y(0)-y(p)}" fill="${c?'#2e9e63':d?'#0b1f44':'#b9d8c5'}"/>`});
+g+=`<path d="${base.map((p,i)=>`${i?'L':'M'}${L+i*w},${y(p)}H${L+(i+1)*w}`).join('')}" fill="none" stroke="#071531" stroke-width="2" stroke-dasharray="5 4"/>`;
+[0,6,12,18].forEach(h=>g+=`<text x="${L+h*w}" y="${H-6}">${h}:00</text>`);
+if(P>0){const mid=a=>{const n=sum(a);return n?sum(a.map((v,i)=>v*(i+.5)))/n:0},ds=m.d.map((v,i)=>i>14?v:0);
+g+=`<text x="${L+Math.max(mid(ds),16)*w}" y="13" text-anchor="middle">Batteries sell</text>`;
+g+=`<text x="${L+14*w}" y="${y(70)}" text-anchor="middle">${W<560?'Buy':'Batteries buy'}</text>`}
+g+=`<text x="${L+2}" y="${y(base[0])-9}"> ${W<560?'Before':'Price before'}</text>`;
+s.innerHTML=g;$('gw').textContent=P.toFixed(1);$('fleet').value=P;
+$('gap').textContent='€'+Math.round(Math.max(...m.p)-Math.min(...m.p));
+$('earn').textContent=(P<.05?100:Math.round(100*margin(P,D)/margin(.01,D)))+'%'}
+const setAuto=v=>{auto=v;$('play').textContent=v?'Pause':'Play'};setAuto(auto);
+$('play').onclick=()=>setAuto(!auto);$('fleet').oninput=e=>{setAuto(false);P=+e.target.value;draw()};
+$('dur').onclick=e=>{const b=e.target.closest('button');if(!b)return;D=+b.dataset.d;document.querySelectorAll('#dur button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});draw()};
+const sizes=new ResizeObserver(draw);sizes.observe($('chart'));
+
+/* ---------- live research graphics ---------- */
+const A='#ffb52e',S='#8dbdff',M='#2c4a86',tx=(x,y,t,a='start',f='#fff')=>`<text x="${x}" y="${y}" text-anchor="${a}" style="fill:${f}">${t}</text>`;
+const turbine=(x,y,r,t)=>`<path d="M${x-2.5},${y+r*2.1}L${x-1},${y}h2L${x+2.5},${y+r*2.1}z" fill="#fff"/>`+[0,120,240].map(a=>`<path d="M${x},${y}q${r*.16},${-r*.45} 0,${-r}q${-r*.12},${r*.5} 0,${r}" fill="#fff" stroke="#fff" stroke-width="1.5" transform="rotate(${a+t*70} ${x} ${y})"/>`).join('');
+const house=(x,y,k=1,lit=A)=>`<path d="M${x-15*k},${y}v${-16*k}l${15*k},${-13*k}l${15*k},${13*k}v${16*k}z" fill="${S}"/><rect x="${x-5*k}" y="${y-13*k}" width="${10*k}" height="${9*k}" fill="${lit}"/>`;
+const flow=(x1,y1,x2,y2,t,c)=>[0,.33,.66].map(o=>{const f=(t*.45+o)%1;return`<circle cx="${x1+(x2-x1)*f}" cy="${y1+(y2-y1)*f}" r="3.5" fill="${c}"/>`}).join('');
+const G={
+storage(t){const f=t/9%1,ch=f<.5,l=ch?f*2:2-f*2,h=8+l*74;return`<path d="M0,152H320V190H0z" fill="${M}"/>`+turbine(48,84,34,ch?t*1.6:t*.35)+house(268,152,1.1,ch?M:A)+house(300,152,.8,ch?M:A)
++`<rect x="125" y="58" width="70" height="94" rx="5" fill="none" stroke="#fff" stroke-width="4"/><rect x="148" y="49" width="24" height="9" fill="#fff"/><rect x="131" y="${146-h}" width="58" height="${h}" fill="${A}"/><path d="M58,130H123M197,130H248" stroke="${M}" stroke-width="3"/>`
++(ch?flow(60,130,121,130,t,A):flow(199,130,247,130,t,A))+tx(160,30,ch?'Charging':'Discharging','middle')+tx(160,176,Math.round(l*100)+'% full','middle')},
+market(t){const c=[14,22,30,46,62,86,116],q=3.6+2.7*Math.sin(t*.7),i=Math.min(6,Math.floor(q)),x=40+q*37,y=158-c[i];return c.map((v,j)=>`<rect x="${40+j*37}" y="${158-v}" width="35" height="${v}" fill="${j<i?S:j===i?A:M}"/>`).join('')
++`<path d="M40,158H300" stroke="#fff" stroke-width="2"/><path d="M${x},158V30" stroke="#fff" stroke-width="2.5"/><path d="M40,${y}H${x}" stroke="${A}" stroke-width="2.5" stroke-dasharray="5 4"/>`+tx(Math.max(70,Math.min(270,x)),22,'Demand','middle')+tx(40,y-7,'Price','start',A)+tx(170,179,'Supply, cheapest first','middle')},
+cash(t){const n=Math.min(12,t*1.5%16);let v=-70,o='';for(let j=0;j<=12;j++){if(j>n)break;const g=j?Math.min(1,n-j+1):1;v=j?v+12*g:-70;const h=Math.abs(v);o+=`<rect x="${26+j*21}" y="${v<0?100:100-h}" width="17" height="${h}" fill="${v<0?S:A}"/>`}
+return o+`<path d="M20,100H305" stroke="#fff" stroke-width="2"/>`+tx(26,90,'Investment')+tx(300,180,'Years','end')+(n>6.8?tx(158,60,'Break-even','middle',A)+`<path d="M158,66V94" stroke="${A}" stroke-width="2"/>`:'')},
+cannibal(t){const f=.5-.5*Math.cos(t*.5),n=1+Math.round(f*7),a=1-f*.72,Y=(x,k)=>84-k*(26*Math.sin(x/22-1)+16*Math.sin(x/11+.6)),pth=k=>{let s='';for(let x=0;x<=280;x+=5)s+=(x?'L':'M')+(20+x)+','+Y(x,k).toFixed(1);return s};
+return`<path d="${pth(1)}" fill="none" stroke="${S}" stroke-width="2" stroke-dasharray="4 5"/><path d="${pth(a)}" fill="none" stroke="${A}" stroke-width="4"/>`+[...Array(8)].map((_,j)=>`<rect x="${22+j*35}" y="146" width="28" height="17" rx="2" fill="${j<n?A:M}"/><rect x="${50+j*35}" y="151" width="4" height="7" fill="${j<n?A:M}"/>`).join('')+tx(20,24,'Daily price')+tx(20,182,n+(n>1?' batteries':' battery'))},
+grid(t){const c=[160,95],n=[[52,46],[268,46],[52,146],[268,146]];return n.map(([x,y],i)=>`<path d="M${x},${y}L${c}" stroke="${M}" stroke-width="4"/>`+(i<2?flow(x,y,...c,t+i*.4,A):flow(...c,x,y,t+i*.4,S))).join('')
++`<rect x="24" y="26" width="56" height="34" fill="${S}"/><path d="M24,43H80M43,26V60M61,26V60" stroke="#071531" stroke-width="2"/><circle cx="268" cy="50" r="33" fill="#071531"/>`+turbine(268,40,23,t)
++`<rect x="134" y="70" width="52" height="50" rx="4" fill="#fff"/><rect x="140" y="${114-38*(.55+.4*Math.sin(t*.8))}" width="40" height="${38*(.55+.4*Math.sin(t*.8))}" fill="${A}"/><circle cx="52" cy="146" r="26" fill="#071531"/>`+house(52,162,1.2)
++`<path d="M236,158v-13l12,-3 9,-13h26l11,13 8,3v13z" fill="${S}"/><circle cx="251" cy="158" r="7" fill="#fff"/><circle cx="287" cy="158" r="7" fill="#fff"/>`+tx(160,140,'Battery','middle')+tx(52,80,'Solar','middle')+tx(268,106,'Wind','middle')+tx(52,182,'Homes','middle')+tx(268,182,'Electric car','middle')},
+forecast(t){const Y=x=>96-30*Math.sin((x+t*26)/26)-14*Math.sin((x+t*26)/61+1),ln=(a,b,d=0)=>{let s='';for(let x=a;x<=b;x+=4)s+=(x>a?'L':'M')+x+','+(Y(x)+d*(x-a)/6).toFixed(1);return s};
+return`<path d="${ln(196,320,-1)}L${ln(196,320,1).slice(1).split('L').reverse().join('L')}z" fill="${M}"/><path d="${ln(0,196)}" fill="none" stroke="${S}" stroke-width="4"/><path d="${ln(196,320)}" fill="none" stroke="${A}" stroke-width="4" stroke-dasharray="8 6"/><path d="M196,26V164" stroke="#fff" stroke-width="2"/><circle cx="196" cy="${Y(196)}" r="6" fill="#fff"/>`+tx(16,24,'Demand')+tx(196,182,'Now','middle')+tx(306,24,'Forecast','end',A)}};
+const svgs=[...document.querySelectorAll('[data-g]')],seen=new Set;let live=!still,clock=3.2,last=0,simSeen=false;
+const paint=()=>svgs.forEach(s=>s.innerHTML=G[s.dataset.g](clock));paint();
+const eye=new IntersectionObserver(es=>es.forEach(e=>{if(e.target===$('chart'))simSeen=e.isIntersecting;else e.isIntersecting?seen.add(e.target):seen.delete(e.target)}));svgs.forEach(s=>eye.observe(s));eye.observe($('chart'));
+const label=()=>{$('motion').textContent=$('motion2').textContent=live?'Pause graphics':'Play graphics';document.body.classList.toggle('halt',!live)};label();$('motion').onclick=$('motion2').onclick=()=>{live=!live;label()};
+const loop=n=>{requestAnimationFrame(loop);if(n-last<40)return;const dt=Math.min(.1,(n-last)/1e3);last=n;
+if(live){clock+=dt;seen.forEach(s=>s.innerHTML=G[s.dataset.g](clock))}
+if(auto&&simSeen){P+=dir*dt*.9;if(P>=8){P=8;dir=-1}if(P<=0){P=0;dir=1}draw()}};requestAnimationFrame(loop);
+addEventListener('hashchange',route);route();
+}
+</script></body></html>
